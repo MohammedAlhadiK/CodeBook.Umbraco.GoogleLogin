@@ -68,12 +68,29 @@ This can be changed in two ways:
 - **Let new people in at once:** list the aliases of the user groups they get, such as `"DefaultUserGroups": ["editor"]`.
 - **Only let in people you added to Umbraco yourself:** set `"NoAccessPage": ""`.
 
+## Pricing
+
+| Licence | Price | Covers |
+|---|---|---|
+| Single site | **$149 per year** | One production domain and all its subdomains, including staging |
+| Agency | **$499 per year** | Up to 10 client sites |
+
+**Launch offer:** the first 10 customers pay **$99** for the first year of a single-site licence.
+
+Prices are in US dollars. Localhost is always free, so you can try everything before you buy. A licence includes the
+updates released during the year. If you don't renew it, the login with Google switches off, and the login with a password
+keeps working.
+
+To buy, or to ask about an invoice, a purchase order or more sites, email [mohammed.s.alhadik@gmail.com](mailto:mohammed.s.alhadik@gmail.com).
+
 ## Licence key
 
 **On localhost the login works without a key**, so you can try it and develop with it freely. On any other domain it needs
-a licence key. Licences are yearly, per website.
+a licence key.
 
-**To buy a licence**, or to ask for the price, email [mohammed.s.alhadik@gmail.com](mailto:mohammed.s.alhadik@gmail.com)
+Licences are yearly, per website: see the [current prices](#pricing).
+
+**To buy a licence**, email [mohammed.s.alhadik@gmail.com](mailto:mohammed.s.alhadik@gmail.com)
 with the domains you want to use it on. You receive a key by email. Add it to `appsettings.json`, or to the environment
 variable `GoogleLogin__LicenceKey`, and restart the site:
 
