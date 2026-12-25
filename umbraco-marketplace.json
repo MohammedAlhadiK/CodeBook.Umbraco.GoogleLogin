@@ -1,0 +1,35 @@
+{
+  "$schema": "https://marketplace.umbraco.com/umbraco-marketplace-schema.json",
+  "Title": "Google login for the Umbraco backoffice",
+  "Description": "Adds a \"Sign in with Google\" button to the login screen of the Umbraco backoffice, so that your team can use their Google Workspace accounts. You set it up in appsettings.json, without writing code. Only accounts of the domains you list can sign in; private Gmail accounts are refused. People who already have an Umbraco user keep their user groups. New people wait for an administrator to give them access, with a page in Arabic and English that says so, or get the user groups you choose. Commercial: free on localhost; other domains need a licence key.",
+  "Category": "Developer Tools",
+  "AlternateCategory": "Editor Tools",
+  "PackageType": "Package",
+  "LicenseTypes": [
+    "Subscription"
+  ],
+  "VersionDependencyMode": "SemVer",
+  "Tags": [
+    "google",
+    "google-workspace",
+    "single-sign-on",
+    "sso",
+    "login",
+    "backoffice"
+  ],
+  "AuthorDetails": {
+    "Name": "Code Book"
+  },
+  "DocumentationUrl": "https://github.com/MohammedAlhadiK/CodeBook.Umbraco.GoogleLogin#readme",
+  "IssueTrackerUrl": "https://github.com/MohammedAlhadiK/CodeBook.Umbraco.GoogleLogin/issues",
+  "Screenshots": [
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/MohammedAlhadiK/CodeBook.Umbraco.GoogleLogin/main/screenshots/01-login.png",
+      "Caption": "The login screen with the Google button"
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/MohammedAlhadiK/CodeBook.Umbraco.GoogleLogin/main/screenshots/02-waiting.png",
+      "Caption": "What people see while they wait for access"
+    }
+  ]
+}
