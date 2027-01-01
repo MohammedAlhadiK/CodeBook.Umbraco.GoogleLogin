@@ -20,15 +20,15 @@
   "AuthorDetails": {
     "Name": "Code Book"
   },
-  "DocumentationUrl": "https://github.com/MohammedAlhadiK/CodeBook.Umbraco.GoogleLogin#readme",
-  "IssueTrackerUrl": "https://github.com/MohammedAlhadiK/CodeBook.Umbraco.GoogleLogin/issues",
+  "DocumentationUrl": "https://github.com/code-book-dev/CodeBook.Umbraco.GoogleLogin#readme",
+  "IssueTrackerUrl": "https://github.com/code-book-dev/CodeBook.Umbraco.GoogleLogin/issues",
   "Screenshots": [
     {
-      "ImageUrl": "https://raw.githubusercontent.com/MohammedAlhadiK/CodeBook.Umbraco.GoogleLogin/main/screenshots/01-login.png",
+      "ImageUrl": "https://raw.githubusercontent.com/code-book-dev/CodeBook.Umbraco.GoogleLogin/main/screenshots/01-login.png",
       "Caption": "The login screen with the Google button"
     },
     {
-      "ImageUrl": "https://raw.githubusercontent.com/MohammedAlhadiK/CodeBook.Umbraco.GoogleLogin/main/screenshots/02-waiting.png",
+      "ImageUrl": "https://raw.githubusercontent.com/code-book-dev/CodeBook.Umbraco.GoogleLogin/main/screenshots/02-waiting.png",
       "Caption": "What people see while they wait for access"
     }
   ]

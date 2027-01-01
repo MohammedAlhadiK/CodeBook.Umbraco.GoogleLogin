@@ -12,7 +12,7 @@ The package is commercial: free on localhost, and with a licence key on other do
 
 ## Demo video
 
-It plays here without sound. To hear the voice that explains each step, [download the MP4](https://github.com/MohammedAlhadiK/CodeBook.Umbraco.GoogleLogin/raw/main/video/demo.mp4) (1:31).
+It plays here without sound. To hear the voice that explains each step, [download the MP4](https://github.com/code-book-dev/CodeBook.Umbraco.GoogleLogin/raw/main/video/demo.mp4) (1:31).
 
 ![Demo video of the Google login](video/demo.webp)
 
@@ -87,7 +87,7 @@ Prices are in US dollars. Localhost is always free, so you can try everything be
 updates released during the year. If you don't renew it, the login with Google switches off, and the login with a password
 keeps working.
 
-To buy, or to ask about an invoice, a purchase order or more sites, email [mohammed.s.alhadik@gmail.com](mailto:mohammed.s.alhadik@gmail.com).
+To buy, or to ask about an invoice, a purchase order or more sites, use the [Code Book contact form](https://code-book.codebook.workers.dev/en/#contact).
 
 ## Licence key
 
@@ -96,7 +96,7 @@ a licence key.
 
 Licences are yearly, per website: see the [current prices](#pricing).
 
-**To buy a licence**, email [mohammed.s.alhadik@gmail.com](mailto:mohammed.s.alhadik@gmail.com)
+**To buy a licence**, use the [Code Book contact form](https://code-book.codebook.workers.dev/en/#contact)
 with the domains you want to use it on. You receive a key by email. Add it to `appsettings.json`, or to the environment
 variable `GoogleLogin__LicenceKey`, and restart the site:
 
@@ -156,9 +156,9 @@ To use your own page for people without a user group, add it to the site, for ex
 ## Help and licence terms
 
 Please open an issue at
-[github.com/MohammedAlhadiK/CodeBook.Umbraco.GoogleLogin/issues](https://github.com/MohammedAlhadiK/CodeBook.Umbraco.GoogleLogin/issues).
+[github.com/code-book-dev/CodeBook.Umbraco.GoogleLogin/issues](https://github.com/code-book-dev/CodeBook.Umbraco.GoogleLogin/issues).
 
 This is commercial software: a paid licence is required to use it on any domain other than localhost. See the
-[licence terms](https://github.com/MohammedAlhadiK/CodeBook.Umbraco.GoogleLogin/blob/main/LICENSE).
+[licence terms](https://github.com/code-book-dev/CodeBook.Umbraco.GoogleLogin/blob/main/LICENSE).
 
 This package is made by Code Book. It is not a product of Google or Umbraco.
